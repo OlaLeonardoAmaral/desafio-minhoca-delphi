@@ -1,0 +1,35 @@
+# Delphi compiled files
+*.dcu
+*.exe
+*.dll
+*.bpl
+*.dcp
+*.map
+*.tds
+
+# Delphi IDE files
+*.identcache
+*.local
+*.stat
+*.otares
+*.projdata
+*.dsk
+
+# Backup / history
+__history/
+*.~*
+*.bak
+
+# Build directories
+Win32/
+Win64/
+Debug/
+Release/
+
+# Temporary files
+*.tmp
+*.log
+
+# Windows
+Thumbs.db
+Desktop.ini
